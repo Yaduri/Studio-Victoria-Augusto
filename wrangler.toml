@@ -1,0 +1,4 @@
+# Configuração da Cloudflare Pages: publica só a pasta do site
+name = "studio-victoria-augusto"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "./site"
